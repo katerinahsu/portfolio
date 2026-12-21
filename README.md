@@ -1,59 +1,95 @@
-# 徐蓓妤作品集｜Personal Portfolio
+# 徐蓓妤｜Katerina Hsu
 
-## 關於我 About Me
+**Data Science · Artificial Intelligence · System Development**
 
-目前就讀於東吳大學資料科學系三年級，對人工智慧、
-資料分析、機器學習及系統開發具有高度興趣。
+## 關於我｜About Me
 
-## 專業技能 Technical Skills
+目前就讀於東吳大學資料科學系三年級，
+對人工智慧、資料分析、機器學習及系統開發具有高度興趣。
 
-- 程式語言：Python、R、SQL、JavaScript
-- 人工智慧：Machine Learning、LLM、RAG
-- 資料分析：Pandas
-- 系統開發：Node.js、Flask
-- 開發工具：GitHub、VS Code
+致力於結合資料科學與人工智慧技術，
+將理論知識應用於實際問題與系統開發。
 
-## 專案作品 Projects
+---
 
-### 01｜人工智慧與機器學習
-- 台灣村里投票率型態分析與預測
+## 專業技能｜Technical Skills
 
-### 02｜系統與應用開發
-- BellyMap 美食推薦機器人
+| 技能類別 | 技術與工具 |
+| --- | --- |
+| 程式語言 | Python、R、SQL、JavaScript |
+| 人工智慧 | Machine Learning、LLM、RAG |
+| 資料分析 | Pandas |
+| 系統開發 | Node.js、Express、Flask |
+| API 串接 | LINE Messaging API、Gemini API、Dialogflow ES |
+| 開發工具 | Git、GitHub、VS Code |
+
+---
+
+## 精選專題｜Featured Projects
 
 ### BellyMap 食在必行｜AI 智慧美食推薦 LINE Bot
 
-**互動科技期末專題｜2026｜已完成**
+> 互動科技期末專題｜2026｜已完成
 
 結合自然語言理解、生成式 AI 與地理資訊，
 依據使用者的料理偏好、地點及預算，
 提供個人化餐廳推薦與步行路線資訊。
 
-**使用技術：**
-JavaScript、Node.js、Express、Dialogflow ES、
-LINE Messaging API、Gemini API、OpenStreetMap、
-Valhalla、ngrok
+**主要功能**
 
-**個人貢獻：**
+- 自然語言理解與多輪對話
+- 使用者定位與料理分類
+- AI 輔助餐廳推薦
+- 步行距離與時間篩選
+- 夜市美食搜尋與替代餐廳推薦
+
+**個人貢獻**
+
 - Node.js 後端部署與系統整合
 - LINE Messaging API 與 Webhook 串接
 - API 驗證、系統除錯及實機測試
 
+**使用技術**
+
+`JavaScript` `Node.js` `Express` `Dialogflow ES`
+`LINE Messaging API` `Gemini API` `OpenStreetMap`
+`Valhalla` `ngrok`
+
 [查看完整專題與原始程式碼](https://github.com/katerinahsu/BellyMap-LineBot)
+
+---
+
+## 其他專題｜Other Projects
+
+### 人工智慧與機器學習
+Artificial Intelligence & Machine Learning
+
+- 台灣村里投票率型態分析與預測
+
+### 系統與應用開發
+System & Application Development
+
 - 電商網站
 
-### 03｜資料分析與視覺化
+### 資料分析與視覺化
+Data Analysis & Visualization
+
 - 統計資料分析
 - 人體姿態估測與動作分析
 
-## 競賽與證照 Achievements
+---
 
-- PSBH 佳作及最佳人氣獎
-- Gemini Educator
-- Google Analytics
+## 競賽與證照｜Achievements & Certifications
 
-## 聯絡資訊 Contact
+| 類別 | 項目 |
+| --- | --- |
+| 競賽 | PSBH 佳作及最佳人氣獎 |
+| 證照 | Gemini Educator |
+| 證照 | Google Analytics |
 
-- GitHub: https://github.com/katerinahsu
-- Gmail: hiiamkaterina@gmail.com
-- phone: 0965332605
+---
+
+## 聯絡資訊｜Contact
+
+- GitHub：[katerinahsu](https://github.com/katerinahsu)
+- Email：[hiamkaterina@gmail.com](mailto:hiamkaterina@gmail.com)
