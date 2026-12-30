@@ -28,52 +28,19 @@
 ## 精選專題｜Featured Projects
 
 
-# POMI — Personalised Obesity Management & Interaction
+### POMI｜AI 智慧電子寵物健康管理提案
 
-2026 PSBH International Problemthon & Solvethon | Team 10
+> PSBH 國際問題解決松 | 2026
 
-## Awards
+結合人工智慧、飲食影像分析、電子寵物互動與遊戲化機制，設計協助兒童建立健康生活習慣的數位健康產品，並透過國際跨領域團隊合作完成創新提案。
 
-- Honorable Mention（佳作）
-- People's Choice Award（人氣獎）
+**核心技術與設計：** AI、Digital Health、Gamification、Product Design
 
-## Project Overview
+**競賽成果：**
+- 🏆 Honorable Mention Award（佳作）
+- 🏆 People's Choice Award（人氣獎）
 
-POMI is an AI-powered digital pet concept designed
-to encourage healthy lifestyle habits among children
-aged 6–12 through gamification, interactive feedback,
-and emotional engagement.
-
-The project combines AI-assisted meal analysis,
-physical activity engagement, virtual pet interaction,
-and a parental dashboard to support healthy habits.
-
-## Key Features
-
-- AI-assisted food image analysis
-- Interactive digital pet companion
-- Visual feedback and gamified rewards
-- Physical activity engagement
-- Parental health dashboard
-
-## Team Members
-
-- Maud Gacquer
-- Pei-Yu Hsu (Soochow University, Data Science)
-- Naw Cho Zar Win
-- Ying-Wei Chen
-
-## Project Materials
-
-- [Project Poster](POMI-Poster.pdf)
-- [Competition Presentation](POMI-Presentation.pdf)
-
-## Competition
-
-2026 PSBH — Problem Solving for Better Health
-International Problemthon & Solvethon
-
-September 6, 2026
+[GitHub 專案與完整競賽成果](https://github.com/katerinahsu/POMI-PSBH-2026) | [YouTube 成果展示影片](https://youtu.be/SkmCWyFHcfc)
 
 
 ### BellyMap 食在必行｜AI 智慧美食推薦 LINE Bot
