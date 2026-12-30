@@ -85,14 +85,40 @@
 
 [查看完整專題與原始程式碼](https://github.com/katerinahsu/reverse-fly-ai-coach) ｜ [線上體驗](https://reverse-fly-ai-coach.onrender.com/)
 
+
+### Taiwan Election Turnout Analysis | 台灣村里選舉投票率分析與預測
+
+> 人工智慧導論期末專題 | 2026
+
+結合政府公開資料、機器學習與互動式資料視覺化，分析台灣村里選舉投票率型態、比較模型預測效能，並透過既有模型進行 2028 年投票率情境估計。
+
+**主要功能**
+
+- 歷史投票率趨勢分析
+- K-means 村里投票率型態分群
+- Linear Regression 與 Random Forest 模型比較
+- 村里層級互動式資料查詢
+- 2028 年投票率情境估計
+
+**個人貢獻**
+
+- 跨組員研究成果整合與資料一致性驗證
+- Flask 後端 API 與前端網頁開發
+- Plotly 互動式資料視覺化
+- 既有 Random Forest 模型載入、推論及結果驗證
+- GitHub 版本管理與 Render 雲端部署
+
+**使用技術**
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `Flask` `HTML` `CSS` `JavaScript` `Plotly` `GitHub` `Render`
+
+[線上互動式網站展示](https://taiwan-election-preodict.onrender.com/)
+
+[查看完整專題與原始程式碼](https://github.com/katerinahsu/Taiwan_election_preodict)
+
 ---
 
 ## 其他專題｜Other Projects
-
-### 人工智慧與機器學習
-Artificial Intelligence & Machine Learning
-
-- 台灣村里投票率型態分析與預測
 
 ### 系統與應用開發
 System & Application Development
@@ -103,7 +129,6 @@ System & Application Development
 Data Analysis & Visualization
 
 - 統計資料分析
-- 人體姿態估測與動作分析
 
 ---
 
