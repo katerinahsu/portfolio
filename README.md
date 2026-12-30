@@ -29,7 +29,7 @@
 
 ### BellyMap 食在必行｜AI 智慧美食推薦 LINE Bot
 
-> 互動科技期末專題｜2026｜已完成
+> 互動科技期末專題｜2026
 
 結合自然語言理解、生成式 AI 與地理資訊，
 依據使用者的料理偏好、地點及預算，
@@ -56,6 +56,36 @@
 `Valhalla` `ngrok`
 
 [查看完整專題與原始程式碼](https://github.com/katerinahsu/BellyMap-LineBot)
+
+
+### Reverse Fly AI Coach｜俯身飛鳥 AI 教練
+
+> 動作捕捉期末專題｜2026
+
+結合電腦視覺、3D 人體姿態估計與動作訊號分析，透過攝影機或訓練影片進行動作辨識、姿勢評分及即時回饋，提供個人化訓練紀錄與動作視覺化分析。
+
+**主要功能**
+
+- 即時人體姿態辨識與自動校正
+- 動作計次、關節角度評分與即時回饋
+- 訓練影片上傳與動作品質分析
+- 3D 動作回放與真人影像疊圖
+- 角速度、Morlet 小波時頻分析與歷史紀錄
+
+**個人貢獻**
+
+- 響應式前端介面設計與攝影機串接
+- 人體姿態辨識、動作分析與訓練流程開發
+- 瀏覽器端推論、本地校正及非同步傳輸最佳化
+- 系統整合、功能測試與 Docker／Render 雲端部署
+
+**使用技術**
+
+`Python` `JavaScript` `MediaPipe` `OpenCV` `Three.js` `NumPy` `Flask` `FastAPI` `SQLite` `Docker` `Render`
+
+[查看完整專題與原始程式碼](https://github.com/katerinahsu/reverse-fly-ai-coach) ｜ [線上體驗](https://reverse-fly-ai-coach.onrender.com/)
+
+---
 
 ---
 
